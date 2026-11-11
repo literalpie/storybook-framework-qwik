@@ -1,5 +1,10 @@
 # Storybook Framework Qwik
 
+> [!NOTE]
+> Status: Barely maintained
+> 
+> I will make an effort to merge and release contributions that fix issues, but I will not proactively make changes or guarantee any timeline for merging PRs.
+
 This is a framework to allow using [Storybook](https://storybook.js.org/) with [Qwik](https://qwik.builder.io/).
 
 ## Limitations
